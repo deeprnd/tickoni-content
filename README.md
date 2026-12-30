@@ -3,7 +3,7 @@
 The creative universe of Tickoni — lore, stories, characters, worlds, and release narratives.
 
 <img
-  src="assets/banners/banner.png"
+  src="assets/banners/banner-lore.png"
   alt="A blue oni studying investment charts beside an abacus and coins"
   width="100%"/>
 
